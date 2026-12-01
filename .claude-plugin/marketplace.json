@@ -1,0 +1,17 @@
+{
+  "name": "bh-shared",
+  "owner": {
+    "name": "Barton Holdridge"
+  },
+  "description": "Free Claude skills from Barton Holdridge, Fractional AI Engineer, for founders who built their app with AI tools.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "vibe-coder-skills",
+      "source": "./plugins/vibe-coder-skills",
+      "description": "12 checks for apps built with AI tools: map your app, plan before building, test bug fixes, check who can see customer data, scan your site, review your backend, stress-test checkout, test prompts, review changes, watch for silent failures, and list who owns your stack.",
+      "category": "development",
+      "tags": ["vibe-coding", "security", "testing", "lovable", "supabase"]
+    }
+  ]
+}
