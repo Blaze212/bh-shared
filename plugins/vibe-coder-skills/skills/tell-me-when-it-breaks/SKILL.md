@@ -1,9 +1,9 @@
 ---
-name: silent-failure-watch
+name: tell-me-when-it-breaks
 description: Finds the parts of an app that could stop working without showing an error - a text or email that never sends, a sync or import that stalls, a scheduled job that stops running, sign-ups or orders that drop to zero, a webhook that stops arriving - and sets up a check and an alert for each one. Can build the alerts in Sentry if the app uses it, or as a simple scheduled check otherwise. Use when the user says "silent failures", "what could break without me knowing", "set up alerts", "monitoring", "watchdog", "how do I know if my app stops working", or "set up Sentry alerts".
 ---
 
-# Silent failure watch
+# Tell me when it breaks
 
 An error you'd see. A text that never sent, or a sync that stopped last Tuesday, sits there until a customer asks. The hard part is the list of what could go quiet. Once you have it, each alert is usually a few lines.
 
@@ -51,4 +51,4 @@ Rules for every check:
 
 ## Step 4: test and report
 
-Trip each check on purpose where it's safe (a test row stuck in "sending", a fake old "last run" time) and confirm the alert arrives. Then write `silent-failure-watch.md`: the failure list, what's now watched, how each alert reaches the user, and what's still unwatched and why.
+Trip each check on purpose where it's safe (a test row stuck in "sending", a fake old "last run" time) and confirm the alert arrives. Then write `tell-me-when-it-breaks.md`: the failure list, what's now watched, how each alert reaches the user, and what's still unwatched and why.

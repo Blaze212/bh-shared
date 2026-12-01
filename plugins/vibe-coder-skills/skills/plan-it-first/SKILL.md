@@ -1,9 +1,9 @@
 ---
-name: bid-before-build
+name: plan-it-first
 description: Makes Claude write a short plan and wait for a "go" before it changes any code - what it will change, which parts of the app it touches, what could break, and how to check it worked. Like a contractor giving a bid before knocking down walls. For founders building with AI tools who keep finding out what the AI changed after something else breaks. Use when the user says "bid first", "plan before you build", "don't change anything yet", "what would you change", or asks for a new feature or a change to an existing app and wants to approve it first.
 ---
 
-# Bid before build
+# Plan it first
 
 Before writing or editing any code for a feature or change, write a short plan, show it, and stop. Build nothing until the user replies "go" (or "yes", "do it", "approved").
 

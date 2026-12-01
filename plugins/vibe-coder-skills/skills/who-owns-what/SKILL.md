@@ -1,9 +1,9 @@
 ---
-name: who-owns-my-stack
+name: who-owns-what
 description: Lists every outside service an app depends on - hosting, database, auth, payments, email, AI, storage, analytics, domains - with what each one does and where its keys live, then walks the owner through whose account each one is in, what it costs and what breaks if that person leaves. For founders whose app was built with AI tools and picked up services along the way. Use when the user says "who owns my stack", "what services does my app use", "list my accounts", "what am I paying for", "handover checklist", "bus factor", or is about to hire a developer, sell, raise or move hosts.
 ---
 
-# Who owns my stack?
+# Who owns what?
 
 Apps built with AI pick up services fast: a database here, an email sender there, a payment account someone opened on a personal card. Before anyone can move, fix or sell the app, they need the list.
 

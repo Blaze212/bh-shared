@@ -1,9 +1,9 @@
 ---
-name: eval-my-prompt
+name: did-my-prompt-get-worse
 description: Sets up a small test set for an AI feature in the user's app - 20 real inputs with the right answer for each, plus simple checks (right fields, right count, right total, nothing made up) - so every prompt change or model swap gets a score before it ships. Keep the version that scores higher. For founders whose product runs on AI output and who change prompts by feel. Use when the user says "eval my prompt", "test my prompt", "did my prompt change make it worse", "compare models", "set up evals", "my AI feature got worse", or is about to change a prompt or model in production.
 ---
 
-# Eval my prompt
+# Did my prompt get worse?
 
 A prompt tweak fixes the example in front of you and can break others you weren't looking at. The fix is a test set: real inputs, the answer you expected, and checks that score every version the same way.
 

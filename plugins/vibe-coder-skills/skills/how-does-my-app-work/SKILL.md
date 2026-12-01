@@ -1,9 +1,9 @@
 ---
-name: map-my-app
-description: Reads an app's code and draws a one-page map of how it works - every screen and what it reads or saves, the database tables, every outside service (payments, email, AI, auth), and where customer data goes after someone hits submit. Written for founders who built their app with AI tools (Lovable, Bolt, Replit, Cursor, v0) and never saw the wiring. Use when the user says "map my app", "how does my app work", "draw my app", "explain my codebase", "what does my app connect to", or before handing an app to a new developer.
+name: how-does-my-app-work
+description: Reads an app's code and draws a one-page map of how it works - every screen and what it reads or saves, the database tables, every outside service (payments, email, AI, auth), and where customer data goes after someone hits submit. Written for founders who built their app with AI tools (Lovable, Bolt, Replit, Cursor, v0) and never saw the wiring. Use when the user says "how does my app work", "how does my app work", "draw my app", "explain my codebase", "what does my app connect to", or before handing an app to a new developer.
 ---
 
-# Map my app
+# How does my app work?
 
 Draw one page that shows how the user's app actually works, in plain English. The reader built the app with an AI tool and knows every screen, but not the wiring behind them.
 

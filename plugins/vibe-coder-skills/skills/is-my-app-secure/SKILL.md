@@ -1,11 +1,11 @@
 ---
-name: backend-security-pass
+name: is-my-app-secure
 description: Reads an app's database rules and server functions (Supabase row level security, migrations, edge functions, Firebase rules, API routes) and ranks what it finds from "fix today" to "plan for it", each with the file, what's wrong in plain English, and the fix. Looks for tables anyone can read, functions that skip the rules, AI and email endpoints anyone can call, and server code that trusts what the browser sends. For founders whose backend was written by an AI tool and never reviewed. Use when the user says "security review", "check my database rules", "check my RLS", "is my backend safe", "review my edge functions", "backend security pass". Read-only.
 ---
 
-# Backend security pass
+# Is my app secure?
 
-The AI tool wrote the database rules and the server code, and often no person has read them since. Read them now and rank what matters. This is an AI first pass: tell the user to have anything critical checked by a person or tested with `can-user-a-see-user-b`.
+The AI tool wrote the database rules and the server code, and often no person has read them since. Read them now and rank what matters. This is an AI first pass: tell the user to have anything critical checked by a person or tested with `can-customers-see-each-other`.
 
 Read only. Don't change files or run anything against the live database.
 
@@ -46,7 +46,7 @@ If the database rules only live in a dashboard (common with Lovable and Supabase
 Write `backend-security-report.md`:
 
 ```markdown
-# Backend security pass for <app> on <date>
+# Security pass for <app> on <date>
 
 What I read: <folders and files>. What I couldn't see: <dashboard-only settings, anything missing>.
 

@@ -1,9 +1,9 @@
 ---
-name: can-user-a-see-user-b
+name: can-customers-see-each-other
 description: Tests whether one customer can see or change another customer's data in the user's app - signs in as test account A and tries to read and change test account B's records, then tries again logged out, and as a teammate without access if the app has roles. Lists every attempt that got data back. For founders whose app was built with AI tools (Supabase, Firebase, Lovable, Bolt, Replit). Use when the user says "can users see each other's data", "test my permissions", "check data isolation", "is customer data walled off", "multi-tenant check", or "can user A see user B". Test accounts and test data only.
 ---
 
-# Can user A see user B?
+# Can customers see each other?
 
 The bug to worry about most in an app built with AI is a quiet one: customer A opens a link and sees customer B's data. Nothing crashes. This skill tries to cause that on purpose, so it's found by you and not by a customer.
 
@@ -42,7 +42,7 @@ Supabase apps: the public key in the browser is meant to be public. What matters
 Write `access-test-report.md`:
 
 ```markdown
-# Can user A see user B? Results for <app> on <date>
+# Can customers see each other? Results for <app> on <date>
 
 Tested as: A, B, logged out, <teammate role>. Environment: <test copy / live>.
 

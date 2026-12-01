@@ -1,9 +1,9 @@
 ---
-name: whats-in-my-bundle
+name: what-can-strangers-see
 description: Looks at a live website from the outside, the way any visitor could, and checks the code it sends to browsers for secret keys and emails that shouldn't be there, explains which keys are public on purpose (like Supabase's anon key) and which aren't, and checks the security headers and cross-site settings the site sends back. Read-only - never logs in or tries an attack. For founders whose app was built with AI tools. Use when the user says "what's in my bundle", "are my keys exposed", "check my site's security headers", "scan my site", "what can people see in my code", or gives a site URL and asks if it's safe.
 ---
 
-# What's in my bundle?
+# What can strangers see?
 
 Every web app sends code to the browser. Anyone can open it with right click, then Inspect. This skill reads what a stranger could read and tells the owner what shouldn't be there.
 
@@ -69,4 +69,4 @@ If a secret key was found, the fix is always: replace (rotate) the key in that s
 
 ## Limits
 
-This only sees what a stranger sees. A clean result says nothing about database rules or server code behind the login. For those, use `backend-security-pass` and `can-user-a-see-user-b`.
+This only sees what a stranger sees. A clean result says nothing about database rules or server code behind the login. For those, use `is-my-app-secure` and `can-customers-see-each-other`.

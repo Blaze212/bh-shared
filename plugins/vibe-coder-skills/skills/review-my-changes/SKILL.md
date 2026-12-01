@@ -1,9 +1,9 @@
 ---
-name: review-before-merge
+name: review-my-changes
 description: Has a fresh reviewer read just the latest change before it goes live and report problems without editing anything - changes touching customer data or money, AI output the app trusts without checking, side effects that only happen sometimes (an email sent twice, a double charge), and what it couldn't check. The AI that wrote the code is a bad pick to review it, so this uses a separate read-only reviewer. Use when the user says "review my changes", "review before merge", "check this before I deploy", "second opinion on this code", "review this PR", or is about to push or publish a change.
 ---
 
-# Review before merge
+# Review my changes
 
 The AI that wrote the code already thinks it's right. Get a second one to read the change, and keep the reviewer read-only: a reviewer that edits tends to patch things and move on, and the user never sees what was wrong.
 
@@ -28,6 +28,8 @@ If it isn't available (for example in the Claude app), do the review yourself an
 
 Read every changed line, and open the surrounding code where needed. Check:
 
+- **Does it do what was asked?** Compare the change to the request or ticket. Missing pieces, wrong behavior, or extra changes no one asked for.
+- **Errors:** what happens when a call fails, a field is empty, or the network drops? Are errors caught and shown, or swallowed?
 - **Customer data:** new queries, tables, rules or API routes. Can one customer reach another's data? Is anything logged or sent that shouldn't be?
 - **Money:** prices, discounts, credits, plan limits, refunds. Does the total come from the server? Can it run twice?
 - **AI output trusted without checking:** model output written straight to the database, shown as HTML, used as a price or a command, or used to decide permissions.
