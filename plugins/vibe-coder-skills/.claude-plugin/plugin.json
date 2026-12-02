@@ -1,10 +1,19 @@
 {
   "name": "vibe-coder-skills",
-  "version": "1.0.1",
-  "description": "12 checks for apps built with AI tools: map your app, plan before building, test bug fixes, check who can see customer data, scan your site, review your backend, stress-test checkout, test prompts, review changes, watch for silent failures, and list who owns your stack.",
+  "version": "1.0.2",
+  "description": "Free checks for apps built with AI tools, one a day. First up: how-does-my-app-work, a one-page map of your app's screens, data and outside services.",
   "author": {
     "name": "Barton Holdridge"
   },
   "license": "MIT",
-  "keywords": ["vibe-coding", "security", "testing", "lovable", "supabase", "replit", "bolt", "cursor"]
+  "keywords": [
+    "vibe-coding",
+    "security",
+    "testing",
+    "lovable",
+    "supabase",
+    "replit",
+    "bolt",
+    "cursor"
+  ]
 }

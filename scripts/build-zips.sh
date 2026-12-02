@@ -15,7 +15,7 @@ for dir in "$plugin"/skills/*/; do
   echo "downloads/$name.zip"
 done
 
-(cd "$plugin" && zip -qrX "$out/vibe-coder-skills-plugin.zip" .claude-plugin agents skills -x '*.DS_Store')
+(cd "$plugin" && zip -qrX "$out/vibe-coder-skills-plugin.zip" .claude-plugin $(ls -d agents 2>/dev/null) skills -x '*.DS_Store')
 echo "downloads/vibe-coder-skills-plugin.zip"
 
 (cd "$plugin" && zip -qrX "$out/all-skills.zip" skills -x '*.DS_Store')

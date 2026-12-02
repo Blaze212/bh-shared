@@ -9,9 +9,15 @@
     {
       "name": "vibe-coder-skills",
       "source": "./plugins/vibe-coder-skills",
-      "description": "12 checks for apps built with AI tools: map your app, plan before building, test bug fixes, check who can see customer data, scan your site, review your backend, stress-test checkout, test prompts, review changes, watch for silent failures, and list who owns your stack.",
+      "description": "Free checks for apps built with AI tools, one a day. First up: how-does-my-app-work, a one-page map of your app's screens, data and outside services.",
       "category": "development",
-      "tags": ["vibe-coding", "security", "testing", "lovable", "supabase"]
+      "tags": [
+        "vibe-coding",
+        "security",
+        "testing",
+        "lovable",
+        "supabase"
+      ]
     }
   ]
 }
