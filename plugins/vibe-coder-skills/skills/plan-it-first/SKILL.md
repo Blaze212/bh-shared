@@ -1,6 +1,6 @@
 ---
 name: plan-it-first
-description: Makes Claude write a short plan and wait for a "go" before it changes any code - a one-page summary of what it will change, what could break and how to check it worked, with the full plan ready if you ask. Like a contractor giving a bid before knocking down walls. For founders building with AI tools who keep finding out what the AI changed after something else breaks. Use when the user says "bid first", "plan before you build", "don't change anything yet", "what would you change", or asks for a new feature or a change to an existing app and wants to approve it first.
+description: Makes Claude write a short plan and wait for a "go" before it changes any code - a one-page summary of what it will change, what could break and how to check it worked, with the full plan ready if you ask. Like a contractor giving a plan before knocking down walls. For founders building with AI tools who keep finding out what the AI changed after something else breaks. Use when the user says "plan first", "plan before you build", "don't change anything yet", "what would you change", or asks for a new feature or a change to an existing app and wants to approve it first.
 ---
 
 # Plan it first
