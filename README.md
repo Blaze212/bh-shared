@@ -11,6 +11,7 @@ Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT lic
 | Day | Skill | What it does | Download |
 |---|---|---|---|
 | 1 | how-does-my-app-work | Draws one page showing how your app works: screens, data, outside services, and where customer data goes | [zip](downloads/how-does-my-app-work.zip) |
+| 2 | plan-it-first | Makes the AI write a short plan and wait for your "go" before it changes any code | [zip](downloads/plan-it-first.zip) |
 
 More skills are coming, one a day.
 

@@ -9,7 +9,7 @@
     {
       "name": "vibe-coder-skills",
       "source": "./plugins/vibe-coder-skills",
-      "description": "Free checks for apps built with AI tools, one a day. First up: how-does-my-app-work, a one-page map of your app's screens, data and outside services.",
+      "description": "Free checks for apps built with AI tools, one a day for 12 days. Out so far: how-does-my-app-work, plan-it-first.",
       "category": "development",
       "tags": [
         "vibe-coding",
