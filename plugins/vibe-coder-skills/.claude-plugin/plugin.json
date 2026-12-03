@@ -1,7 +1,7 @@
 {
   "name": "vibe-coder-skills",
-  "version": "1.0.4",
-  "description": "Free checks for apps built with AI tools, one a day for 12 days. Out so far: how-does-my-app-work, plan-it-first.",
+  "version": "1.0.5",
+  "description": "Free checks for apps built with AI tools, one a day for 12 days. Out so far: how-does-my-app-work, plan-it-first, be-brutally-honest.",
   "author": {
     "name": "Barton Holdridge"
   },
