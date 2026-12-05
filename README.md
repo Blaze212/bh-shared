@@ -14,6 +14,7 @@ Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT lic
 | 2 | plan-it-first | Makes the AI write a short plan and wait for your "go" before it changes any code | [zip](downloads/plan-it-first.zip) |
 | 3 | be-brutally-honest | Gets an honest critique: the strongest reasons your plan fails, and no caving when you just disagree | [zip](downloads/be-brutally-honest.zip) |
 | 4 | fix-with-a-test | Fixes a bug by first writing a test that catches it, so it can't quietly come back | [zip](downloads/fix-with-a-test.zip) |
+| 5 | can-customers-see-each-other | Logs in as one test customer and tries to reach another's data | [zip](downloads/can-customers-see-each-other.zip) |
 
 More skills are coming, one a day.
 
