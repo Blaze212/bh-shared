@@ -15,6 +15,7 @@ Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT lic
 | 3 | be-brutally-honest | Gets an honest critique: the strongest reasons your plan fails, and no caving when you just disagree | [zip](downloads/be-brutally-honest.zip) |
 | 4 | fix-with-a-test | Fixes a bug by first writing a test that catches it, so it can't quietly come back | [zip](downloads/fix-with-a-test.zip) |
 | 5 | can-customers-see-each-other | Logs in as one test customer and tries to reach another's data | [zip](downloads/can-customers-see-each-other.zip) |
+| 6 | what-can-strangers-see | Looks at your live site like a stranger would, for exposed keys and missing security settings | [zip](downloads/what-can-strangers-see.zip) |
 
 More skills are coming, one a day.
 
