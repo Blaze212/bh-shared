@@ -19,13 +19,17 @@ The bug to worry about most in an app built with AI is a quiet one: customer A o
 Ask for:
 
 1. The app's address (test copy if possible).
-2. Two test accounts, A and B, that belong to different customers (or different companies, if the app's customers are businesses).
+2. Two test accounts, A and B, that belong to different customers (or different companies, if the app's customers are businesses). The user brings these: every app signs people up differently, so don't try to make accounts yourself.
 3. If the app has roles (admin, member, viewer): a third account on A's team with the lowest role.
-4. In B's account, create a few records the user can recognize: a note titled "B-SECRET", an order, a file, whatever the app stores.
+4. In B's account, create a few records the user can recognize: a note titled "B-SECRET", an order, a file, whatever the app stores. If you can log in as B, you can make them yourself through the app or the same requests it sends.
 
 Then read the code (if you can see it) to list what to test: every page with an id in its address (`/orders/123`), every table, every server function and API route. If you can't see the code, click through the app as B and write down every address and request that loads B's data.
 
+Mark the server functions and API routes that use an admin key (a service key, service account or database superuser). Those skip the database's own access rules, so each one has to check who's asking by itself. Test them first.
+
 ## Step 2: try to get in
+
+**First, a control.** Do each attempt below as A on A's own record. It should work. If it fails too, your request is wrong, and a failed attempt on B's record proves nothing.
 
 For each of B's records, try each of these and write down what happened:
 
@@ -34,8 +38,13 @@ For each of B's records, try each of these and write down what happened:
 3. **As A, try to change it.** Repeat an update or delete request with B's record id. Use a harmless change, like editing the "B-SECRET" title.
 4. **Logged out.** Open B's link and replay the read request with no login.
 5. **As the low-role teammate** (if there is one): try the actions only an admin should do.
+6. **As B, upgrade yourself.** Try to change your own role, plan, admin flag or billing status, the same way the app saves your name or profile. Then try to turn on a paid feature for yourself.
 
-Supabase apps: the public key in the browser is meant to be public. What matters is row level security on every table. Check the migrations or the dashboard for tables with it turned off, and test those first.
+Supabase apps: the public key in the browser is meant to be public. What matters is row level security on every table. Check the migrations or the dashboard for tables with it turned off, and test those first. Edge functions that use the service-role key skip row level security.
+
+A table or page where B has no records can't prove a door held. Put it under "Not tested" unless you added B's records there first.
+
+When you're done, delete the test records you made, as B. Some apps won't let a user delete everything they made: list what's left.
 
 ## Step 3: report
 
@@ -53,7 +62,10 @@ Tested as: A, B, logged out, <teammate role>. Environment: <test copy / live>.
 <short list>
 
 ## Not tested
-<pages or tables you couldn't reach, and why>
+<pages or tables you couldn't reach, or where B had no records, and why>
+
+## Leftover test data
+<test records you couldn't delete, and where they are>
 ```
 
 Every "door that opened" gets a plain-English line on why it matters ("any logged-in customer can read every order in the system"), the file or table to fix if you can see the code, and the fix in one line.
