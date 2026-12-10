@@ -17,6 +17,7 @@ Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT lic
 | 5 | can-customers-see-each-other | Logs in as one test customer and tries to reach another's data | [zip](downloads/can-customers-see-each-other.zip) |
 | 6 | what-can-strangers-see | Looks at your live site like a stranger would, for exposed keys and missing security settings | [zip](downloads/what-can-strangers-see.zip) |
 | 7 | is-my-app-secure | Reads your database rules and server code and ranks what to fix first | [zip](downloads/is-my-app-secure.zip) |
+| 8 | checkout-stress-test | Tries every mix of products, bundles and discount codes before customers do | [zip](downloads/checkout-stress-test.zip) |
 
 More skills are coming, one a day.
 
