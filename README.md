@@ -19,6 +19,7 @@ Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT lic
 | 7 | is-my-app-secure | Reads your database rules and server code and ranks what to fix first | [zip](downloads/is-my-app-secure.zip) |
 | 8 | checkout-stress-test | Tries every mix of products, bundles and discount codes before customers do | [zip](downloads/checkout-stress-test.zip) |
 | 9 | did-my-prompt-get-worse | Builds a 20-example test so you know if a prompt or model change made things better or worse | [zip](downloads/did-my-prompt-get-worse.zip) |
+| 10 | review-my-changes | A second AI reviews each change before it goes live, and reports without editing | [zip](downloads/review-my-changes.zip) |
 
 More skills are coming, one a day.
 
