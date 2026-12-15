@@ -20,6 +20,7 @@ Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT lic
 | 8 | checkout-stress-test | Tries every mix of products, bundles and discount codes before customers do | [zip](downloads/checkout-stress-test.zip) |
 | 9 | did-my-prompt-get-worse | Builds a 20-example test so you know if a prompt or model change made things better or worse | [zip](downloads/did-my-prompt-get-worse.zip) |
 | 10 | review-my-changes | A second AI reviews each change before it goes live, and reports without editing | [zip](downloads/review-my-changes.zip) |
+| 11 | tell-me-when-it-breaks | Finds what could stop working without an error, and sets up an alert for each | [zip](downloads/tell-me-when-it-breaks.zip) |
 
 More skills are coming, one a day.
 
