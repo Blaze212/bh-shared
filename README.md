@@ -4,6 +4,8 @@
 
 A skill is a small set of instructions you add to your AI assistant once. After that, you ask for it by name ("how does my app work") and it does that job the same way every time.
 
+Are you a fractional looking for roles? Go to [prompts for fractionals](#prompts-for-fractionals).
+
 Made by Barton Holdridge, Fractional AI Engineer. Free to use and share (MIT license).
 
 ## The 12 skills
@@ -123,6 +125,14 @@ Cursor reads skills on its own.
 Just ask in plain words. "How does my app work?" "Plan it first: add team invites." "Is anyone able to see another customer's data?" The assistant picks the right skill from what you ask.
 
 A few of the skills test your live app. They tell you to use test accounts and test data, never real customers. Please do.
+
+## Prompts for fractionals
+
+These aren't skills, so there's nothing to install. Open one, copy the message and paste it into your assistant.
+
+| Prompt | What it does | Works in |
+|---|---|---|
+| [Fractional job watcher](prompts/fractional-job-watcher.md) | Checks the fractional job boards twice a week and scores each new role from 0 to 10 against your own offer. It learns from what you tell it about the results | Claude Duet |
 
 ## For people changing these skills
 
