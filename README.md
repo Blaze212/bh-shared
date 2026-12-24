@@ -33,7 +33,7 @@ To download a zip, click its link above, then click the download button (the arr
 
 | Skill | What it does | Download |
 |---|---|---|
-| claude-duet-handoff | Helps Claude and Claude Duet find and edit the same docs and artifacts, so you don't lose work or start over when you switch | [zip](downloads/claude-duet-handoff.zip) |
+| duet-handoff | Helps Claude and Claude Duet find and edit the same docs and artifacts, so you don't lose work or start over when you switch | [zip](downloads/duet-handoff.zip) |
 
 This one isn't in all-skills.zip or the plugin, so download it here. Then follow the [Claude app steps](#claude-app-claudeai-desktop-or-web), signed in to the same Claude account you use in Duet.
 
@@ -52,10 +52,11 @@ The menus below were checked in December 2026. These apps change their menus oft
 Works on every plan, including Free.
 
 1. Turn on code execution: **Settings**, then **Capabilities**, then switch on **Create and edit files** (it may be called "Code execution" on your screen).
-2. Go to **Customize**, then **Skills**.
-3. Click **+**, then **Create skill**, then **Upload a skill**.
-4. Pick the zip you downloaded. Don't unzip it first.
-5. Make sure the skill is switched on in the list.
+2. Open the upload screen. The menu depends on which layout you have:
+   - If you see **Plugins** in the sidebar, click it, then click **Add**, then **Upload plugin**. It takes a single skill's zip too.
+   - If you see **Customize** in the sidebar, go to **Customize**, then **Skills**. Click **+**, then **Create skill**, then **Upload a skill**.
+3. Pick the zip you downloaded. Don't unzip it first.
+4. Make sure the skill is in your list and switched on.
 
 On a Team or Enterprise plan, an owner has to allow skills first under **Organization settings**, then **Plugins & skills**.
 

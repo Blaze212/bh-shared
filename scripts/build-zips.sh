@@ -7,8 +7,8 @@ plugin="$root/plugins/vibe-coder-skills"
 out="$root/downloads"
 
 mkdir -p "$out"
-# claude-duet-handoff.zip isn't built from the plugin, so keep it.
-find "$out" -name '*.zip' ! -name 'claude-duet-handoff.zip' -delete
+# duet-handoff.zip isn't built from the plugin, so keep it.
+find "$out" -name '*.zip' ! -name 'duet-handoff.zip' -delete
 
 for dir in "$plugin"/skills/*/; do
   name="$(basename "$dir")"
