@@ -29,6 +29,14 @@ Want them all? [all-skills.zip](downloads/all-skills.zip) has every skill folder
 
 To download a zip, click its link above, then click the download button (the arrow) on the GitHub page that opens.
 
+## A skill for Claude and Claude Duet
+
+| Skill | What it does | Download |
+|---|---|---|
+| claude-duet-handoff | Helps Claude and Claude Duet find and edit the same docs and artifacts, so you don't lose work or start over when you switch | [zip](downloads/claude-duet-handoff.zip) |
+
+This one isn't in all-skills.zip or the plugin, so download it here. Then follow the [Claude app steps](#claude-app-claudeai-desktop-or-web), signed in to the same Claude account you use in Duet.
+
 ## Which assistant can I use?
 
 Most of these skills read your app's code. That works best in a tool that can see your code: Claude Code, Cursor, Codex or the Gemini command-line tool. In a chat app (Claude, ChatGPT, Gemini), connect your GitHub repo or upload your code first.
